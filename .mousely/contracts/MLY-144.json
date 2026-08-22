@@ -11,8 +11,8 @@
   },
   "request_receipt": {
     "kind": "github-event",
-    "id": "pending:MLY-144",
-    "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    "id": "github-pr:Mouse-ly/mousely-macos-app#1:MLY-144",
+    "sha256": "02376ccf07fb2e60334778a2fd978d717b051b0fbf34150b08c42d3bfc702003"
   },
   "motivation": "Enable KARS and the Mousely Agent OS safely in this repository.",
   "intent": "Install the reviewed MLY-144 repository baseline without changing product behavior.",
