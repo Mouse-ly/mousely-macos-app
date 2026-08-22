@@ -2,7 +2,7 @@
   "schema_version": "TaskContract.v1",
   "id": "MLY-144",
   "created_at": "2026-08-22T04:00:00.000Z",
-  "source_revision": "6d6b210938f138ee5b087437acdbbbe4ddf380d6",
+  "source_revision": "abafc75fcaf4c72fe7675425fe3529f9868a5ca5",
   "redaction_state": "clear",
   "source": {
     "kind": "direct",
@@ -12,7 +12,7 @@
   "request_receipt": {
     "kind": "github-event",
     "id": "github-pr:Mouse-ly/mousely-macos-app#1:MLY-144",
-    "sha256": "ec95a3f26c4dd66ce83e307f6f18ff8f2df069e99f534a974760b31296201111"
+    "sha256": "f565d9fc27f85546d8009201aa438c7507ce2c4ee17fa81f9cbf08419c7185a9"
   },
   "motivation": "Enable KARS and the Mousely Agent OS safely in this repository.",
   "intent": "Install the reviewed MLY-144 repository baseline without changing product behavior.",
@@ -66,7 +66,7 @@
   "base_branch": "main",
   "base_branch_sha": "4eaed32575959f98544a8d250cffaa7c9ae7b474",
   "dependencies": [
-    "Mouse-ly/mousely-ops@6d6b210938f138ee5b087437acdbbbe4ddf380d6"
+    "Mouse-ly/mousely-ops@abafc75fcaf4c72fe7675425fe3529f9868a5ca5"
   ],
   "edit_scope": {
     "allowed_globs": [
